@@ -1,6 +1,6 @@
 # 🚀 SupportIQ – AI-Powered Ticket Management System
 
-A backend-focused ticket management system built for learning and interview preparation. This project demonstrates real-world backend engineering concepts including REST APIs, database integration, caching, AI integration, containerization, and cloud deployment.
+A backend-focused ticket management system built for learning. This project demonstrates real-world backend engineering concepts including REST APIs, database integration, caching, AI integration, containerization, and cloud deployment.
 
 ---
 
